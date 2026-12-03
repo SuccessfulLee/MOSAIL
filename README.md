@@ -1,16 +1,13 @@
 # MOSAIL
 
 MOSAIL is a semi-supervised online classifier for data streams affected
-by concept drift. It combines a random-feature global classifier with
-prototype-local experts and a recent-label k-nearest-neighbor expert.
-Multi-scale drift statistics guide prototype adaptation, and two
-screening paths share a class-level budget for pseudo-label updates.
+by concept drift .
 
 ## Files
 
 | File | Purpose |
 | --- | --- |
-| `MOSAIL.py` | Standalone model and online learning interface |
+| `MOSAIL.py` | Standalone model and online learning interface  |
 | `run_demo.py` | Reproducible demonstration on a synthetic stream with one abrupt change |
 | `requirements.txt` | Python dependency |
 
@@ -54,6 +51,3 @@ for x, y in stream:
 model.flush()
 ```
 
-Call `flush()` at the end of the stream to process any partial block.
-Use `predict_proba(x)` for a prediction with learning disabled. The
-default model uses 128 random Fourier features and blocks of 32 samples.
